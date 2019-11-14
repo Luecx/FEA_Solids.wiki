@@ -4,11 +4,17 @@
 
 The main-gui class is [MeshEditor](https://github.com/Luecx/FEA_Solids/blob/master/src/solids_2d/visual/application/MeshEditor.java)
 
+### Known bugs
+ * selecting a node with the mouse will highlight the node in the underformed state
+ * trying to repaint the panel when it is solving the problem can cause the solver to crash
+
 ### Important notes
  * ! It is very important to not update the screen while it is solving the problem. This might cause crashes! This is only ensured during topology optimization!
  * a cartesian coordinate system is used. `x` goes to the 'right' and `y` goes to the 'top'.
  * the display has always the same `x` and `y`-range which can be adjusted under.
  
+
+------
 
 ### Creating meshes
 Mesh > new Mesh (`ctrl + N`) offers 2 templates to choose from including a sketch:
