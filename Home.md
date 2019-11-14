@@ -5,8 +5,9 @@
 The main-gui class is [MeshEditor](https://github.com/Luecx/FEA_Solids/blob/master/src/solids_2d/visual/application/MeshEditor.java)
 
 ### Important notes
- * a cartesian coordinate system is used. `x` goes to the 'right' and `y` goes to the 'top'
- * the display has always the same `x` and `y`-range which can be adjusted under .
+ * ! It is very important to not update the screen while it is solving the problem. This might cause crashes! This is only ensured during topology optimization!
+ * a cartesian coordinate system is used. `x` goes to the 'right' and `y` goes to the 'top'.
+ * the display has always the same `x` and `y`-range which can be adjusted under.
  
 
 ### Creating meshes
