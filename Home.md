@@ -90,7 +90,11 @@ reduce youngs-module by a factor of `cutoff_ratio_strength`
 * default settings
 * time: 1h
 
-   
+
+![](https://image.prntscr.com/image/JoVFFTixQu_1eB_eGcRtVg.png)
+* rectangle (100 x 100)
+* default settings
+* time: a few minutes
 
 
 
