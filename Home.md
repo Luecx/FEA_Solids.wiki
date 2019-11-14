@@ -4,12 +4,12 @@
 
 The main-gui class is [MeshEditor](https://github.com/Luecx/FEA_Solids/blob/master/src/solids_2d/visual/application/MeshEditor.java)
 
-### important notes
+### Important notes
  * a cartesian coordinate system is used. `x` goes to the 'right' and `y` goes to the 'top'
  * the display has always the same `x` and `y`-range which can be adjusted under .
  
 
-### creating meshes
+### Creating meshes
 Mesh > new Mesh (`ctrl + N`) offers 2 templates to choose from including a sketch:
  1. rectangle form defined by `width` and `height`.\
  `subdivisions x` defines the amount of subdivisons in `x`-direction.\
@@ -24,7 +24,7 @@ Mesh > new Mesh (`ctrl + N`) offers 2 templates to choose from including a sketc
     `subdivisions y` defines the amount of subdivisons in `y`-direction.
   
 ------  
-### camera controls
+### Camera controls
 `Visual` offers 6 camera controls:
 * move up (`arrow up`)
 * move down (`arrow down`)
@@ -34,7 +34,7 @@ Mesh > new Mesh (`ctrl + N`) offers 2 templates to choose from including a sketc
 * zoom out (`numpad-`)
 
 ------
-### render controls
+### Render controls
 `Visual` offers the following render controls:
    * render wireframe (`w`) to render a border around each triangle
    * render grid (`g`) to render a grid in the background
@@ -62,7 +62,7 @@ This will reset when the render mode is changed.
 
 ------
 
-### generating boundary conditions
+### Generating boundary conditions
 To generate boundary conditions, there are 2 panels on the left hand side of the window (`selective generation`, `automatic generation`). both can generate either a support or a force. the difference is that automatic generation takes a range of x` and `y`-values. Any node that satisfies these conditions will receive the given boundary. whereas when using the selective generation, the user is required to click on a node in the frame. It is helpful to activate wireframe for this. The selected node will be highlighted in red.
 
 ------
@@ -79,10 +79,11 @@ There is one method of optimization implemented so far (`Solver > topology optim
    loop until cutoff_ratio >= cutoff_ratio_end
    1. calculate stresses
    2. if maximum stress exceeds `max_stress` </mul> `max_stress_interrupt`, the algorithm is finished\
-   3. iterate over `cutoff_ratio` elements with the lowest stress and if `element_stress < max_stress * cutoff_limit`, reduce youngs-module by a factor of `cutoff_ratio_strength`
-
+   3. iterate over `cutoff_ratio` elements with the lowest stress and if `element_stress < max_stress * cutoff_limit`, 
+reduce youngs-module by a factor of `cutoff_ratio_strength`
+4. increase `cutoff_ratio` by `cutoff_step`
 ------
-### galery
+### Galery
 
 ![](https://image.prntscr.com/image/1TgsUl6jTWyXefpJSgqI1Q.png)
 * rectangle (500 x 100)
