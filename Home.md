@@ -1,3 +1,5 @@
+
+
 ## MeshEditor
 
 The main-gui class is [MeshEditor](https://github.com/Luecx/FEA_Solids/blob/master/src/solids_2d/visual/application/MeshEditor.java)
@@ -20,7 +22,8 @@ Mesh > new Mesh (`ctrl + N`) offers 2 templates to choose from including a sketc
     `phi` is the angle at which the arc is curved.\
     `subdivisions x` defines the amount of subdivisons in `x`-direction.\
     `subdivisions y` defines the amount of subdivisons in `y`-direction.
-    
+  
+------  
 ### camera controls
 `Visual` offers 6 camera controls:
 * move up (`arrow up`)
@@ -30,6 +33,7 @@ Mesh > new Mesh (`ctrl + N`) offers 2 templates to choose from including a sketc
 * zoom in (`numpad+`)
 * zoom out (`numpad-`)
 
+------
 ### render controls
 `Visual` offers the following render controls:
    * render wireframe (`w`) to render a border around each triangle
@@ -50,9 +54,45 @@ Furthermore, it offers different render-modes:
    * render displacement y (`8`) to render the displacement in `y-direction`
    
 The color-palette can be adjusted by tweaking the upper and lower limit: 
-   * increase upper limit (`U`) to scale the upper limit by $$\dfrac{1}{0.6}\$$
-   * decrease upper limit (`Z`) to scale the upper limit by $$0.6\$$
-   * increase lower limit (`T`) to scale the lower limit by $$\dfrac{1}{0.6}\$$
-   * decrease lower limit (`R`) to scale the lower limit by $$0.6\$$
-h<sub>&theta;</sub>(x) = &theta;<sub>o</sub> x + &theta;<sub>1</sub>x
+   * increase upper limit (`U`) to scale the upper limit by 1/0.6
+   * decrease upper limit (`Z`) to scale the upper limit by 0.6
+   * increase lower limit (`T`) to scale the lower limit by 1/0.6
+   * decrease lower limit (`R`) to scale the lower limit by 0.6
+This will reset when the render mode is changed.
+
+------
+
+### generating boundary conditions
+To generate boundary conditions, there are 2 panels on the left hand side of the window (`selective generation`, `automatic generation`). both can generate either a support or a force. the difference is that automatic generation takes a range of x` and `y`-values. Any node that satisfies these conditions will receive the given boundary. whereas when using the selective generation, the user is required to click on a node in the frame. It is helpful to activate wireframe for this. The selected node will be highlighted in red.
+
+------
+
+### Solving
+To solve the given mesh including the boundary conditions, click on `Solver > solve`
+This will deactivate wireframe and activate the stress rendering.
+
+### Topology optimization
+There is one method of optimization implemented so far (`Solver > topology optimization > Simple`) which iteratively optimizes the structure without using gradients.
+1. evaluate maximum young-module in structure
+2. initialize `cutoff_ratio = cutoff_ratio_start`
+3. 
+   loop until cutoff_ratio >= cutoff_ratio_end
+   1. calculate stresses
+   2. if maximum stress exceeds `max_stress` </mul> `max_stress_interrupt`, the algorithm is finished\
+   3. iterate over `cutoff_ratio` elements with the lowest stress and if `element_stress < max_stress * cutoff_limit`, reduce youngs-module by a factor of `cutoff_ratio_strength`
+
+------
+### galery
+
+![](https://image.prntscr.com/image/1TgsUl6jTWyXefpJSgqI1Q.png)
+* rectangle (500 x 100)
+* default settings
+* time: 1h
+
+   
+
+
+
+
+
 
