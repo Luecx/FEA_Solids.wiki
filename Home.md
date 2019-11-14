@@ -54,6 +54,5 @@ The color-palette can be adjusted by tweaking the upper and lower limit:
    * decrease upper limit (`Z`) to scale the upper limit by $$0.6\$$
    * increase lower limit (`T`) to scale the lower limit by $$\dfrac{1}{0.6}\$$
    * decrease lower limit (`R`) to scale the lower limit by $$0.6\$$
-
-    h<sub>&theta;</sub>(x) = &theta;<sub>o</sub> x + &theta;<sub>1</sub>x
+h<sub>&theta;</sub>(x) = &theta;<sub>o</sub> x + &theta;<sub>1</sub>x
 
