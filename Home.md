@@ -7,6 +7,7 @@ The main-gui class is [MeshEditor](https://github.com/Luecx/FEA_Solids/blob/mast
 ### Known bugs
  * selecting a node with the mouse will highlight the node in the underformed state
  * trying to repaint the panel when it is solving the problem can cause the solver to crash
+ * the key and label for displaying the E-module and the displacement is swapped
 
 ### Important notes
  * ! It is very important to not update the screen while it is solving the problem. This might cause crashes! This is only ensured during topology optimization!
