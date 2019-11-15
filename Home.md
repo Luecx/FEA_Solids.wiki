@@ -93,7 +93,7 @@ reduce youngs-module by a factor of `cutoff_ratio_strength`
  * trying to repaint the panel when it is solving the problem can cause the solver to crash
 ------
 
-### Galery
+### Gallery
 
 ![](https://image.prntscr.com/image/1TgsUl6jTWyXefpJSgqI1Q.png)
 * rectangle (500 x 100)
