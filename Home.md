@@ -20,7 +20,7 @@ Mesh > new Mesh (`ctrl + N`) offers 2 templates to choose from including a sketc
  `Subdivisions x` defines the amount of subdivisons in `x`-direction.\
  `subdivisions y` defines the amount of subdivisons in `y`-direction.
    
- 2. rectangle form defined by `R1`,`R2`,`L`,`phi`. \
+ 2. Rectangle form defined by `R1`,`R2`,`L`,`phi`. \
     `R1` is the inner radius.\
     `R2` is the outer radius.\
     `L` is the length of the non curved part at both ends of the arc.\
