@@ -31,38 +31,38 @@ Mesh > new Mesh (`ctrl + N`) offers 2 templates to choose from including a sketc
 ------  
 ### Camera controls
 `Visual` offers 6 camera controls:
-* Move up (`arrow up`)
-* Move down (`arrow down`)
-* Move left (`arrow left`)
-* Move right (`arrow right`)
-* Zoom in (`numpad+`)
-* Zoom out (`numpad-`)
+* Move up (`arrow up`).
+* Move down (`arrow down`).
+* Move left (`arrow left`).
+* Move right (`arrow right`).
+* Zoom in (`numpad+`).
+* Zoom out (`numpad-`).
 
 ------
 ### Render controls
 `Visual` offers the following render controls:
-   * Render wireframe (`w`) to render a border around each triangle
-   * Render grid (`g`) to render a grid in the background
-   * Render loads (`b`) to render the boundary conditions
-   * Render keybinds (`k`) to render all the keybinds in the bottom left corner
-   * Render mohr (`m`) to render the direction of the force
+   * Render wireframe (`w`) to render a border around each triangle.
+   * Render grid (`g`) to render a grid in the background.
+   * Render loads (`b`) to render the boundary conditions.
+   * Render keybinds (`k`) to render all the keybinds in the bottom left corner.
+   * Render mohr (`m`) to render the direction of the force.
 
 Furthermore, it offers different render-modes:
-   * Render nothing (`0`)
-   * Render stress (`1`) to render von-mises stress
-   * Render displacement (`2`) to render the displacement
-   * Render render E-Module (`3`) to render youngs-module
-   * Render stress x (`4`) to render the stress in `x-direction` aka. `sigma_x`
-   * Render stress y (`5`) to render the stress in `y-direction` aka. `sigma_y`
-   * Render stress xy (`6`) to render the stress in `xy-direction` aka. `tau`
-   * Render displacement x (`7`) to render the displacement in `x-direction`
-   * Render displacement y (`8`) to render the displacement in `y-direction`
+   * Render nothing (`0`).
+   * Render stress (`1`) to render von-mises stress.
+   * Render displacement (`2`) to render the displacement.
+   * Render render E-Module (`3`) to render youngs-module.
+   * Render stress x (`4`) to render the stress in `x-direction` aka. `sigma_x`.
+   * Render stress y (`5`) to render the stress in `y-direction` aka. `sigma_y`.
+   * Render stress xy (`6`) to render the stress in `xy-direction` aka. `tau`.
+   * Render displacement x (`7`) to render the displacement in `x-direction`.
+   * Render displacement y (`8`) to render the displacement in `y-direction`.
    
 The color-palette can be adjusted by tweaking the upper and lower limit: 
-   * Increase upper limit (`U`) to scale the upper limit by 1/0.6
-   * Decrease upper limit (`Z`) to scale the upper limit by 0.6
-   * Increase lower limit (`T`) to scale the lower limit by 1/0.6
-   * Decrease lower limit (`R`) to scale the lower limit by 0.6
+   * Increase upper limit (`U`) to scale the upper limit by 1/0.6.
+   * Decrease upper limit (`Z`) to scale the upper limit by 0.6.
+   * Increase lower limit (`T`) to scale the lower limit by 1/0.6.
+   * Decrease lower limit (`R`) to scale the lower limit by 0.6.
 This will reset when the render mode is changed.
 
 ------
@@ -78,33 +78,33 @@ This will deactivate wireframe and activate the stress rendering.
 
 ### Topology optimization
 There is one method of optimization implemented so far (`Solver > topology optimization > Simple`) which iteratively optimizes the structure without using gradients.
-1. Evaluate maximum young-module in structure
-2. Initialize `cutoff_ratio = cutoff_ratio_start`
+1. Evaluate maximum young-module in structure.
+2. Initialize `cutoff_ratio = cutoff_ratio_start`.
 3. 
-   Loop until cutoff_ratio >= cutoff_ratio_end
-   1. Calculate stresses
-   2. If maximum stress exceeds `max_stress` </mul> `max_stress_interrupt`, the algorithm is finished
+   Loop until cutoff_ratio >= cutoff_ratio_end.
+   1. Calculate stresses.
+   2. If maximum stress exceeds `max_stress` </mul> `max_stress_interrupt`, the algorithm is finished.
    3. Iterate over `cutoff_ratio` elements with the lowest stress and if `element_stress < max_stress * cutoff_limit`, 
-reduce youngs-module by a factor of `cutoff_ratio_strength`
-4. Increase `cutoff_ratio` by `cutoff_step`
+reduce youngs-module by a factor of `cutoff_ratio_strength`.
+4. Increase `cutoff_ratio` by `cutoff_step`.
 ------
 
 ### Known bugs
- * trying to repaint the panel when it is solving the problem can cause the solver to crash
+ * trying to repaint the panel when it is solving the problem can cause the solver to crash.
 ------
 
 ### Gallery
 
 ![](https://image.prntscr.com/image/1TgsUl6jTWyXefpJSgqI1Q.png)
-* Rectangle (500 x 100)
-* Default settings
-* Time: 1h
+* Rectangle (500 x 100).
+* Default settings.
+* Time: 1h.
 
 
 ![](https://image.prntscr.com/image/JoVFFTixQu_1eB_eGcRtVg.png)
-* Rectangle (100 x 100)
-* Default settings
-* Time: a few minutes
+* Rectangle (100 x 100).
+* Default settings.
+* Time: a few minutes.
 
 
 
