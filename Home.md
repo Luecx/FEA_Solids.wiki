@@ -2,50 +2,50 @@
 
 ## MeshEditor
 
-The main-gui class is [MeshEditor](https://github.com/Luecx/FEA_Solids/blob/master/src/solids_2d/visual/application/MeshEditor.java)
+The main-GUI class is [MeshEditor](https://github.com/Luecx/FEA_Solids/blob/master/src/solids_2d/visual/application/MeshEditor.java).
 
 
 
 ### Important notes
- * ! It is very important to not update the screen while it is solving the problem. This might cause crashes! This is only ensured during topology optimization!
- * a cartesian coordinate system is used. `x` goes to the 'right' and `y` goes to the 'top'.
- * the display has always the same `x` and `y`-range which can be adjusted under.
+ * It is very important to not update the screen while it is solving the problem. This might cause crashes! This is only ensured during topology optimization!
+ * A cartesian coordinate system is used. `x` goes to the 'right' and `y` goes to the 'top'.
+ * The display has always the same `x` and `y`-range which can be adjusted under.
  
 
 ------
 
 ### Creating meshes
 Mesh > new Mesh (`ctrl + N`) offers 2 templates to choose from including a sketch:
- 1. rectangle form defined by `width` and `height`.\
- `subdivisions x` defines the amount of subdivisons in `x`-direction.\
+ 1. Rectangle form defined by `width` and `height`.\
+ `Subdivisions x` defines the amount of subdivisons in `x`-direction.\
  `subdivisions y` defines the amount of subdivisons in `y`-direction.
    
  2. rectangle form defined by `R1`,`R2`,`L`,`phi`. \
     `R1` is the inner radius.\
     `R2` is the outer radius.\
     `L` is the length of the non curved part at both ends of the arc.\
-    `phi` is the angle at which the arc is curved.\
-    `subdivisions x` defines the amount of subdivisons in `x`-direction.\
-    `subdivisions y` defines the amount of subdivisons in `y`-direction.
+    `Phi` is the angle at which the arc is curved.\
+    `Subdivisions x` defines the amount of subdivisons in `x`-direction.\
+    `Subdivisions y` defines the amount of subdivisons in `y`-direction.
   
 ------  
 ### Camera controls
 `Visual` offers 6 camera controls:
-* move up (`arrow up`)
-* move down (`arrow down`)
-* move left (`arrow left`)
-* move right (`arrow right`)
-* zoom in (`numpad+`)
-* zoom out (`numpad-`)
+* Move up (`arrow up`)
+* Move down (`arrow down`)
+* Move left (`arrow left`)
+* Move right (`arrow right`)
+* Zoom in (`numpad+`)
+* Zoom out (`numpad-`)
 
 ------
 ### Render controls
 `Visual` offers the following render controls:
-   * render wireframe (`w`) to render a border around each triangle
-   * render grid (`g`) to render a grid in the background
-   * render loads (`b`) to render the boundary conditions
-   * render keybinds (`k`) to render all the keybinds in the bottom left corner
-   * render mohr (`m`) to render the direction of the force
+   * Render wireframe (`w`) to render a border around each triangle
+   * Render grid (`g`) to render a grid in the background
+   * Render loads (`b`) to render the boundary conditions
+   * Render keybinds (`k`) to render all the keybinds in the bottom left corner
+   * Render mohr (`m`) to render the direction of the force
 
 Furthermore, it offers different render-modes:
    * render nothing (`0`)
