@@ -81,7 +81,7 @@ There is one method of optimization implemented so far (`Solver > topology optim
 1. Evaluate maximum young-module in structure.
 2. Initialize `cutoff_ratio = cutoff_ratio_start`.
 3. 
-   Loop until cutoff_ratio >= cutoff_ratio_end.
+   Loop while `cutoff_ratio <= cutoff_ratio_end`.
    1. Calculate stresses.
    2. If maximum stress exceeds `max_stress` </mul> `max_stress_interrupt`, the algorithm is finished.
    3. Iterate over `cutoff_ratio` elements with the lowest stress and if `element_stress < max_stress * cutoff_limit`, 
