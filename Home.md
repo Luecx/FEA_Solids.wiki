@@ -86,7 +86,7 @@ There is one method of optimization implemented so far (`Solver > topology optim
    2. If maximum stress exceeds `max_stress` </mul> `max_stress_interrupt`, the algorithm is finished.
    3. Iterate over `cutoff_ratio` elements with the lowest stress and if `element_stress < max_stress * cutoff_limit`, 
 reduce youngs-module by a factor of `cutoff_ratio_strength`.
-4. Increase `cutoff_ratio` by `cutoff_step`.
+   4. Increase `cutoff_ratio` by `cutoff_step`.
 ------
 
 ### Known bugs
