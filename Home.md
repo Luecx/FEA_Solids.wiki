@@ -73,7 +73,7 @@ To generate boundary conditions, there are 2 panels on the left hand side of the
 ------
 
 ### Solving
-To solve the given mesh including the boundary conditions, click on `Solver > solve`
+To solve the given mesh including the boundary conditions, click on `Solver > solve`.
 This will deactivate wireframe and activate the stress rendering.
 
 ### Topology optimization
