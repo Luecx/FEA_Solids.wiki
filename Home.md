@@ -9,7 +9,7 @@ The main-GUI class is [MeshEditor](https://github.com/Luecx/FEA_Solids/blob/mast
 ### Important notes
  * It is very important to not update the screen while it is solving the problem. This might cause crashes! This is only ensured during topology optimization!
  * A cartesian coordinate system is used. `x` goes to the 'right' and `y` goes to the 'top'.
- * The display has always the same `x` and `y`-range which can be adjusted under.
+ * The display has always the same `x` and `y`-range which can be adjusted under `Visual > Zoom`.
  
 
 ------
