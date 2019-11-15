@@ -68,7 +68,7 @@ This will reset when the render mode is changed.
 ------
 
 ### Generating boundary conditions
-To generate boundary conditions, there are 2 panels on the left hand side of the window (`selective generation`, `automatic generation`). both can generate either a support or a force. the difference is that automatic generation takes a range of x` and `y`-values. Any node that satisfies these conditions will receive the given boundary. whereas when using the selective generation, the user is required to click on a node in the frame. It is helpful to activate wireframe for this. The selected node will be highlighted in red.
+To generate boundary conditions, there are 2 panels on the left hand side of the window (`selective generation`, `automatic generation`). both can generate either a support or a force. The difference is that automatic generation takes a range of x` and `y`-values. Any node that satisfies these conditions will receive the given boundary. Whereas when using the selective generation, the user is required to click on a node in the frame. It is helpful to activate wireframe for this. The selected node will be highlighted in red.
 
 ------
 
@@ -78,15 +78,15 @@ This will deactivate wireframe and activate the stress rendering.
 
 ### Topology optimization
 There is one method of optimization implemented so far (`Solver > topology optimization > Simple`) which iteratively optimizes the structure without using gradients.
-1. evaluate maximum young-module in structure
-2. initialize `cutoff_ratio = cutoff_ratio_start`
+1. Evaluate maximum young-module in structure
+2. Initialize `cutoff_ratio = cutoff_ratio_start`
 3. 
-   loop until cutoff_ratio >= cutoff_ratio_end
-   1. calculate stresses
-   2. if maximum stress exceeds `max_stress` </mul> `max_stress_interrupt`, the algorithm is finished\
-   3. iterate over `cutoff_ratio` elements with the lowest stress and if `element_stress < max_stress * cutoff_limit`, 
+   Loop until cutoff_ratio >= cutoff_ratio_end
+   1. Calculate stresses
+   2. If maximum stress exceeds `max_stress` </mul> `max_stress_interrupt`, the algorithm is finished\
+   3. Iterate over `cutoff_ratio` elements with the lowest stress and if `element_stress < max_stress * cutoff_limit`, 
 reduce youngs-module by a factor of `cutoff_ratio_strength`
-4. increase `cutoff_ratio` by `cutoff_step`
+4. Increase `cutoff_ratio` by `cutoff_step`
 ------
 
 ### Known bugs
