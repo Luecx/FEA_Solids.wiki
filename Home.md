@@ -68,7 +68,7 @@ This will reset when the render mode is changed.
 ------
 
 ### Generating boundary conditions
-To generate boundary conditions, there are 2 panels on the left hand side of the window (`selective generation`, `automatic generation`). both can generate either a support or a force. The difference is that automatic generation takes a range of x` and `y`-values. Any node that satisfies these conditions will receive the given boundary. Whereas when using the selective generation, the user is required to click on a node in the frame. It is helpful to activate wireframe for this. The selected node will be highlighted in red.
+To generate boundary conditions, there are 2 panels on the left hand side of the window (`selective generation`, `automatic generation`). Both can generate either a support or a force. The difference is that automatic generation takes a range of x` and `y`-values. Any node that satisfies these conditions will receive the given boundary. Whereas when using the selective generation, the user is required to click on a node in the frame. It is helpful to activate wireframe for this. The selected node will be highlighted in red.
 
 ------
 
