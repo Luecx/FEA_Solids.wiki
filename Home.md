@@ -48,21 +48,21 @@ Mesh > new Mesh (`ctrl + N`) offers 2 templates to choose from including a sketc
    * Render mohr (`m`) to render the direction of the force
 
 Furthermore, it offers different render-modes:
-   * render nothing (`0`)
-   * render stress (`1`) to render von-mises stress
-   * render displacement (`2`) to render the displacement
-   * render render E-Module (`3`) to render youngs-module
-   * render stress x (`4`) to render the stress in `x-direction` aka. `sigma_x`
-   * render stress y (`5`) to render the stress in `y-direction` aka. `sigma_y`
-   * render stress xy (`6`) to render the stress in `xy-direction` aka. `tau`
-   * render displacement x (`7`) to render the displacement in `x-direction`
-   * render displacement y (`8`) to render the displacement in `y-direction`
+   * Render nothing (`0`)
+   * Render stress (`1`) to render von-mises stress
+   * Render displacement (`2`) to render the displacement
+   * Render render E-Module (`3`) to render youngs-module
+   * Render stress x (`4`) to render the stress in `x-direction` aka. `sigma_x`
+   * Render stress y (`5`) to render the stress in `y-direction` aka. `sigma_y`
+   * Render stress xy (`6`) to render the stress in `xy-direction` aka. `tau`
+   * Render displacement x (`7`) to render the displacement in `x-direction`
+   * Render displacement y (`8`) to render the displacement in `y-direction`
    
 The color-palette can be adjusted by tweaking the upper and lower limit: 
-   * increase upper limit (`U`) to scale the upper limit by 1/0.6
-   * decrease upper limit (`Z`) to scale the upper limit by 0.6
-   * increase lower limit (`T`) to scale the lower limit by 1/0.6
-   * decrease lower limit (`R`) to scale the lower limit by 0.6
+   * Increase upper limit (`U`) to scale the upper limit by 1/0.6
+   * Decrease upper limit (`Z`) to scale the upper limit by 0.6
+   * Increase lower limit (`T`) to scale the lower limit by 1/0.6
+   * Decrease lower limit (`R`) to scale the lower limit by 0.6
 This will reset when the render mode is changed.
 
 ------
@@ -96,15 +96,15 @@ reduce youngs-module by a factor of `cutoff_ratio_strength`
 ### Gallery
 
 ![](https://image.prntscr.com/image/1TgsUl6jTWyXefpJSgqI1Q.png)
-* rectangle (500 x 100)
-* default settings
-* time: 1h
+* Rectangle (500 x 100)
+* Default settings
+* Time: 1h
 
 
 ![](https://image.prntscr.com/image/JoVFFTixQu_1eB_eGcRtVg.png)
-* rectangle (100 x 100)
-* default settings
-* time: a few minutes
+* Rectangle (100 x 100)
+* Default settings
+* Time: a few minutes
 
 
 
