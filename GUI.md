@@ -78,6 +78,7 @@ There are some predefined materials under `Mesh > materials`. Custom materials c
  1. Editing/adding the entries in `resources/material/default.txt` where the first entry is the name of the material, the second one is the elasiticity module and the third is the poisson-ratio.
  2. Creating a new file in `resources/material`. Any material defined in the file will be placed in a sub-menu.
 
+Note that any material defined in `default` will **not** be placed in a sub-menu.
 ------
 
 ### Solving
