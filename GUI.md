@@ -70,11 +70,13 @@ This will reset when the render mode is changed.
 ### Generating boundary conditions
 To generate boundary conditions, there are 2 panels on the left hand side of the window (`selective generation`, `automatic generation`). Both can generate either a support or a force. The difference is that automatic generation takes a range of x` and `y`-values. Any node that satisfies these conditions will receive the given boundary. Whereas when using the selective generation, the user is required to click on a node in the frame. It is helpful to activate wireframe for this. The selected node will be highlighted in red.
 
-### changing material properties
+------
+
+### Changing material properties
 
 There are some predefined materials under `Mesh > materials`. Custom materials can be added by one of two ways:
- 1. editing/adding the entries in `resources/material/default.txt` where the first entry is the name of the material, the second one is the elasiticity module and the third is the poisson-ratio.
- 2. creating a new file in `resources/material`. Any material defined in the file will be placed in a sub-menu.
+ 1. Editing/adding the entries in `resources/material/default.txt` where the first entry is the name of the material, the second one is the elasiticity module and the third is the poisson-ratio.
+ 2. Creating a new file in `resources/material`. Any material defined in the file will be placed in a sub-menu.
 
 ------
 
