@@ -89,7 +89,7 @@ Note that any material defined in `default` will **not** be placed in a sub-menu
 
 ### Solving
 To solve the given mesh including the boundary conditions, click on `Solver > solve`.
-This will deactivate wireframe and activate the stress rendering.
+After it has been solved, the stress will be displayed.
 
 ### Topology optimization
 There is one method of optimization implemented so far (`Solver > topology optimization > Simple`) which iteratively optimizes the structure without using gradients.
