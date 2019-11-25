@@ -20,23 +20,29 @@ Mesh > new Mesh (`ctrl + N`) offers 2 templates to choose from including a sketc
  `Subdivisions x` defines the amount of subdivisons in `x`-direction.\
  `subdivisions y` defines the amount of subdivisons in `y`-direction.
    
- 2. Rectangle form defined by `R1`,`R2`,`L`,`phi`. \
+ 2. Arc form defined by `R1`,`R2`,`L`,`phi`. \
     `R1` is the inner radius.\
     `R2` is the outer radius.\
     `L` is the length of the non curved part at both ends of the arc.\
     `Phi` is the angle at which the arc is curved.\
-    `Subdivisions x` defines the amount of subdivisons in `x`-direction.\
-    `Subdivisions y` defines the amount of subdivisons in `y`-direction.
+    `Subdivisions x` defines the amount of subdivisons along the curve.\
+    `Subdivisions y` defines the amount of subdivisons perpendicular to the curve.
+
+ 3. Square with hole defined by `A`,`R`. \
+    `R` is the inner radius.\
+    `A` is the side length of the square.\
+    `Subdivisions x` defines the amount of subdivisons along one side of the square.\
+    `Subdivisions y` defines the amount of subdivisons in from the center to the border of the square.
   
 ------  
 ### Camera controls
 `Visual` offers 6 camera controls:
-* Move up (`arrow up`).
-* Move down (`arrow down`).
-* Move left (`arrow left`).
-* Move right (`arrow right`).
-* Zoom in (`numpad+`).
-* Zoom out (`numpad-`).
+* Move up (`ctrl + arrow up`).
+* Move down (`ctrl + arrow down`).
+* Move left (`ctrl + arrow left`).
+* Move right (`ctrl + arrow right`).
+* Zoom in (`ctrl + numpad+`).
+* Zoom out (`ctrl + numpad-`).
 
 ------
 ### Render controls
