@@ -107,7 +107,7 @@ reduce youngs-module by a factor of `cutoff_ratio_strength`.
 ### Known bugs
  * trying to repaint the panel when it is solving the problem can cause the solver to crash.
  * the button `Mesh > materials > new material` has not been implented yet
- * reopening the window to run topology-optimization requried the Go-button to be pressed twice.
+ * reopening the window to run topology-optimization requries the Go-button to be pressed twice.
  
 ------
 
