@@ -102,6 +102,9 @@ There is one method of optimization implemented so far (`Solver > topology optim
    3. Iterate over `cutoff_ratio` elements with the lowest stress and if `element_stress < max_stress * cutoff_limit`, 
 reduce youngs-module by a factor of `cutoff_ratio_strength`.
    4. Increase `cutoff_ratio` by `cutoff_step`.
+
+Debuging will create a new folder in the same directory as the .jar file called 'debugOutput'. Inside will be a new folder labeled by a timestamp. The timestamp equals the amount of seconds that passed since midnight, January 1, 1970 UTC.
+Inside will be 2 images showing youngs-module and the stress after each iteration.
 ------
 
 ### Known bugs
