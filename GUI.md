@@ -119,13 +119,19 @@ Inside will be 2 images showing youngs-module and the stress after each iteratio
 ![](https://image.prntscr.com/image/1TgsUl6jTWyXefpJSgqI1Q.png)
 * Rectangle (500 x 100).
 * Default settings.
-* Time: 1h.
+* Time: 30 min.
 
 
 ![](https://image.prntscr.com/image/JoVFFTixQu_1eB_eGcRtVg.png)
 * Rectangle (100 x 100).
 * Default settings.
 * Time: a few minutes.
+
+
+![](https://image.prntscr.com/image/P3_DhghQQ5ebiiwU4EoVkw.png)
+* Arc with hole (connected, 40x30)
+* Default settings
+* Time: 3 minutes
 
 
 
