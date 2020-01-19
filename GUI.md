@@ -85,6 +85,9 @@ There are some predefined materials under `Mesh > materials`. Custom materials c
  2. Creating a new file in `resources/material`. Any material defined in the file will be placed in a sub-menu.
 
 Note that any material defined in `default` will **not** be placed in a sub-menu.
+
+material properties can also be asigned using the mesh->material->new material button.
+
 ------
 
 ### Solving
