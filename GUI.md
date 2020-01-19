@@ -86,7 +86,7 @@ There are some predefined materials under `Mesh > materials`. Custom materials c
 
 Note that any material defined in `default` will **not** be placed in a sub-menu.
 
-material properties can also be asigned using the mesh->material->new material button.
+material properties can also be asigned using the `Mesh > material > new material` button.
 
 ------
 
