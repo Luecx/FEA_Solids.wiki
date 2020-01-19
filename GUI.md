@@ -103,13 +103,13 @@ There is one method of optimization implemented so far (`Solver > topology optim
 reduce youngs-module by a factor of `cutoff_ratio_strength`.
    4. Increase `cutoff_ratio` by `cutoff_step`.
 
+
 Debuging will create a new folder in the same directory as the .jar file called 'debugOutput'. Inside will be a new folder labeled by a timestamp. The timestamp equals the amount of seconds that passed since midnight, January 1, 1970 UTC.
 Inside will be 2 images showing youngs-module and the stress after each iteration.
 ------
 
 ### Known bugs
  * trying to repaint the panel when it is solving the problem can cause the solver to crash.
- * the button `Mesh > materials > new material` has not been implented yet
  * reopening the window to run topology-optimization requries the Go-button to be pressed twice.
  
 ------
