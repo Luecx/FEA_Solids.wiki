@@ -2,6 +2,10 @@
 
 ## MeshEditor
 
+
+
+
+
 The main-GUI class is [MeshEditor](https://github.com/Luecx/FEA_Solids/blob/master/src/solids_2d/visual/application/MeshEditor.java).
 
 
@@ -74,7 +78,7 @@ This will reset when the render mode is changed.
 ------
 
 ### Generating boundary conditions
-To generate boundary conditions, there are 2 panels on the left hand side of the window (`selective generation`, `automatic generation`). Both can generate either a support or a force. The difference is that automatic generation takes a range of x` and `y`-values. Any node that satisfies these conditions will receive the given boundary. Whereas when using the selective generation, the user is required to click on a node in the frame. It is helpful to activate wireframe for this. The selected node will be highlighted in red.
+To generate boundary conditions, there are 2 panels on the left hand side of the window (`selective generation`, `automatic generation`). Both can generate either a support or a force. The difference is that automatic generation takes a range of `x` and `y`-values. Any node that satisfies these conditions will receive the given boundary. Whereas when using the selective generation, the user is required to click on a node in the frame. It is helpful to activate wireframe for this. The selected node will be highlighted in red.
 
 ------
 
@@ -124,7 +128,7 @@ Inside will be 2 images showing youngs-module and the stress after each iteratio
 ![](https://image.prntscr.com/image/1TgsUl6jTWyXefpJSgqI1Q.png)
 * Rectangle (500 x 100).
 * Default settings.
-* Time: 30 min.
+* Time: 10 min.
 
 
 ![](https://image.prntscr.com/image/JoVFFTixQu_1eB_eGcRtVg.png)
@@ -136,7 +140,7 @@ Inside will be 2 images showing youngs-module and the stress after each iteratio
 ![](https://image.prntscr.com/image/P3_DhghQQ5ebiiwU4EoVkw.png)
 * Arc with hole (connected, 40x30)
 * Default settings
-* Time: 3 minutes
+* Time: 1 minute
 
 
 
